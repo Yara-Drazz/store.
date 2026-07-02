@@ -1,0 +1,158 @@
+header.flex {
+    /*left side*/
+    justify-content: space-between;
+    padding-inline: 10%;
+    padding-top: 1.2rem;
+
+    & .links .fa-solid {
+        margin-right: 0.2rem;
+    }
+
+    & .sign-in {
+        margin-inline: 1rem;
+    }
+
+    & .sign-in,
+    & .register {
+        border: 1px solid var(--bodyFont);
+        color: black;
+        padding: 0.44rem 1rem;
+        border-radius: 55px;
+        font-size: 0.8rem;
+        font-weight: 500;
+    }
+
+    & .sign-in:hover,
+    & .register:hover,
+    & .sign-in:hover .fa-solid,
+    & .register:hover .fa-solid {
+        background-color: var(--bodyFont);
+        color: goldenrod;
+    }
+
+    & .cart {
+        background-color: var(--bodyFont);
+        color: goldenrod;
+        font-size: 0.9rem;
+        padding: 0.44rem 1.1rem 0.44rem 0.6rem;
+        border-radius: 55px;
+    }
+
+    & .cart .fa-solid {
+        color: goldenrod;
+    }
+
+    & .products-number {
+        position: absolute;
+        right: 0;
+        top: -13px;
+        font-size: 0.7rem;
+        font-weight: bold;
+        background-color: blueviolet;
+        height: 22px;
+        width: 22px;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+    }
+
+    /*right side*/
+    & .fa-bag-shopping {
+        font-size: 4rem;
+        color: goldenrod;
+    }
+
+    & .sign-in:hover,
+    & .register:hover {
+        border: 2px solid goldenrod;
+        padding: 0.5rem 1.1rem;
+    }
+    & .cart:hover {
+        border: 2px solid goldenrod;
+        padding: 0.5rem 1.1rem 0.5rem 0.7rem;
+    }
+}
+
+@media (width < 600px) {
+    header.flex {
+        justify-content: center;
+        padding-inline: 0%;
+
+        & .links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        & .logo {
+            display: none;
+        }
+    }
+}
+
+.scroll-down {
+    position: fixed;
+    right: 0;
+    left: 0;
+    background-color: goldenrod;
+    z-index: 11;
+    height: 80px;
+    padding-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+}
+
+/* أيقونات المستخدم وتسجيل الدخول */
+.scroll-down .fa-user-plus,
+.scroll-down .fa-right-to-bracket {
+    color: goldenrod;
+}
+
+/* اللوجو وأيقونة حقيبة التسوق */
+.scroll-down .logo,
+.scroll-down .fa-bag-shopping {
+    font-size: 1rem;
+    color: black;
+}
+
+.scroll-down .fa-bag-shopping {
+    font-size: 2.5rem !important;
+    color: black !important;
+}
+
+/* أزرار التسجيل وتسجيل الدخول */
+.scroll-down .sign-in,
+.scroll-down .register {
+    color: goldenrod !important;
+    background-color: black;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.scroll-down .sign-in:hover,
+.scroll-down .register:hover {
+    background-color: white;
+    color: goldenrod;
+    border: 2px solid wheat !important;
+}
+
+.scroll-down .cart:hover {
+    border: 2px solid wheat !important;
+}
+
+.scroll-down .logo {
+    font-size: 1rem;
+    transition: transform 0.3s ease-in-out;
+}
+
+.scroll-down .logo:hover {
+    transform: scale(0.95);
+}

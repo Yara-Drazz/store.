@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/footer.css">
+
+    <link rel="stylesheet" href="../css/cart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="shortcut icon" href="../images/yellow.svg" type="image/x-icon">
+</head>
+
+<body style="height: 100vh;
+ display: grid;
+ grid-template-rows:auto 1fr auto ;
+ align-items: center;">
+    <header class=" flex">
+
+        <a href="../index.html" class="logo">
+            <i class="fa-solid fa-bag-shopping " style="color:goldenrod; font-size: 2rem;"></i>
+            <span style="font-weight: bold; color: black;">R E</span>
+            <p style="letter-spacing: 5px; color: black;"> STORE</p>
+
+        </a>
+
+
+        <div class="links">
+            <a style="position: relative;" class="cart" href="#">
+                <i class="fa-solid fa-cart-plus"></i>
+                $0.00
+                <span class="products-number">0</span>
+
+            </a>
+            <a class="sign-in" href="./signin.html">
+                <i class="fa-solid fa-right-to-bracket"></i>
+                sign in</a>
+            <a class="register" href="./register.html">
+                <i class="fa-solid fa-user-plus"></i>
+                register</a>
+        </div>
+
+
+
+    </header>
+
+
+    <main style="text-align: center;" class=" ">
+        <section class="caart ">
+            <article class="product flex">
+                <button>
+                    <i class="fa-solid fa-trash-can"></i>
+                </button>
+                <p class="price">$133</p>
+                <div class="flex" style="margin-right: 1rem;">
+                    <button class="decrease">-</button>
+                    <div class="quantity flex">3</div>
+                    <button class="increase">+</button>
+                </div>
+                <p class="tittle">product tittle</p>
+                <img style="border-radius: 0.22rem;" width="70" height="70" alt="" src="../images/pro-8.jpeg" />
+            </article>
+            <article class="product flex">
+                <button>
+                    <i class="fa-solid fa-trash-can"></i>
+                </button>
+                <p class="price">$133</p>
+                <div class="flex" style="margin-right: 1rem;">
+                    <button class="decrease">-</button>
+                    <div class="quantity flex">3</div>
+                    <button class="increase">+</button>
+                </div>
+                <p class="tittle">product tittle</p>
+                <img style="border-radius: 0.22rem;" width="70" height="70" alt="" src="../images/pro-4.jpeg" />
+            </article>
+            <article class="product flex">
+                <button>
+                    <i class="fa-solid fa-trash-can"></i>
+                </button>
+                <p class="price">$133</p>
+                <div class="flex" style="margin-right: 1rem;">
+                    <button class="decrease">-</button>
+                    <div class="quantity flex">3</div>
+                    <button class="increase">+</button>
+                </div>
+                <p class="tittle">product tittle</p>
+                <img style="border-radius: 0.22rem;" width="70" height="70" alt="" src="../images/pro-5.jpeg" />
+            </article>
+        </section>
+
+
+
+
+        <button class="clear">
+            <i style="color: #fff; margin-right: 0.2rem;" class="fa-solid fa-trash-can icon"></i>
+
+            Clear Cart</button>
+
+
+        <section class="summary">
+            <h1>Cart Summary</h1>
+            <div class="flex">
+                <p class="Subtotal">Subtotal</p>
+                <p>$1999</p>
+            </div>
+            <button disabled class="checkout">CHECK OUT</button>
+            <a href="../pages/signin.html"> Please Sign in to continue.</a>
+        </section>
+    </main>
+
+
+
+
+
+
+    <footer>
+        Designed and developed by
+        <span>Yara Wael</span>
+        @2025
+    </footer>
+    <!-- index.html -->
+    <script src="../index.html"></script>
+    <script src="../js/cart.js"></script>
+
+    
+
+
+</body>
+
+</html>

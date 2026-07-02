@@ -1,0 +1,145 @@
+
+
+
+div.top-img {
+    position: relative;
+    height: 100dvh;
+    background: url(../images/bg---3.jpeg) no-repeat center/cover fixed;
+}
+
+@media (width < 1000px) {
+    div.top-img {
+        background-position: center;
+    }
+}
+
+section.content {
+    font-size: 2rem;
+    position: absolute;
+    top: 60%;
+    transform: translateY(-50%);
+    margin-left: 10%;
+}
+
+section.content .lifestyle {
+    text-transform: uppercase;
+    font-size: 1.7rem;
+}
+
+section.content .female,
+section.content .sale {
+    font-weight: bold;
+}
+
+section.content .sale {
+    margin-block: 0.5rem;
+}
+
+section.content .sale span {
+    color: brown;
+    margin-left: 0.8rem;
+}
+
+section.content .free {
+    font-size: 1.5rem;
+}
+
+section.content button {
+    background-color: black;
+    color: #fff;
+    margin-top: 0.9rem;
+    font-size: 1.8rem;
+    font-weight: bold;
+    border-radius: 4px;
+    padding: 0.6rem 1.6rem;
+    transition: 0.3s ease-in-out;
+    width: 150px;  /* عرض الزر */
+    height: 50px;  /* ارتفاع الزر */
+    
+    
+    
+}
+
+section.content button:hover {
+    background-color: goldenrod;
+    color: white;
+    transform: scale(1.05);
+}
+
+main h1 .recommended {
+    margin: 2.3rem 0 2rem 2%;
+}
+
+@media (width < 600px) {
+    main h1 .recommended {
+        margin-left: 0;
+        font-size: 1.4rem;
+    }
+}
+
+main .fa-check {
+    margin-left: 1.5rem;
+}
+
+@media (width < 600px) {
+    main {
+        width: 100%;
+    }
+}
+
+main section.products.flex {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem 1.4rem;
+}
+
+main section.products.flex article.card {
+    border-radius: 5px;
+    box-shadow: 0px 2px 1px -1px rgba(0, 0, 0, 0.2),
+                0px 1px 1px 0px rgba(0, 0, 0, 0.14),
+                0px 1px 3px 0px rgba(0, 0, 0, 0.12);
+    transition: 0.2s;
+}
+
+main section.products.flex article.card:hover {
+    scale: 1.1;
+}
+
+main section.products.flex img {
+    border-radius: 5px 5px 0 0;
+}
+
+main section.products.flex .card .content {
+    background-color: #fff;
+    border-radius: 0 0 5px 5px;
+    padding: 0.7rem 0.4rem 0;
+}
+
+main section.products.flex .card .content .description {
+    font-size: 0.8rem;
+    margin-top: 0.6rem;
+    line-height: 1.1rem;
+}
+
+main section.products.flex .card .content .price {
+    margin-left: 0.88rem;
+    font-size: 0.9rem;
+    color: goldenrod;
+    font-weight: bold;
+}
+
+main section.products.flex .add {
+    margin-right: 0.88rem;
+    background-color: goldenrod;
+    color: #fff;
+    border-radius: 4px;
+    padding: 6px 8px;
+    font-size: 0.7rem;
+    gap: 0.33rem;
+}
+
+main section.products.flex .fa-solid {
+    color: #fff;
+}
+
+

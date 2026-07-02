@@ -1,0 +1,206 @@
+/*colors*/
+:root{
+    --bodyBG: #fff ;
+    --bodyFont: black ;
+    --border: #FFC0CB ;
+    --footer : #DB7093 ;
+    --header : #DB7093 ;
+    
+}
+body{
+    background-color: var(--bodyBG);
+    color: var(--bodyFont)
+}
+
+/*classes*/
+.border{
+    border: 4px solid red;
+}
+.flex{
+    display: flex;
+    align-items: center;
+}
+
+/*General*/
+
+*{
+    margin: 0;
+    padding: 0;
+}
+/*html*/
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap')
+html{ 
+    
+
+}
+
+*,*:before, *:after {box-sizing: inherit;}
+
+
+
+a , button{
+    all:unset;
+    display: inline-block;
+    transition:0.2s ;
+}
+
+button:active, a:active{
+    scale:0.9;
+}
+
+button:hover, a:hover{
+    cursor: pointer;
+}
+button:disabled{
+    opacity: 0.7;
+    cursor: not-allowed;
+    scale: 1;
+}
+
+li{
+    
+    list-style: none;
+}
+
+main{
+    width: 80%;
+    margin-inline: auto;
+}
+
+/*scollel*/
+::-webkit-scrollbar {
+    width: 0.88rem;
+}
+   
+::-webkit-scrollbar-track {
+    border: 7px solid #292c3b;
+    box-shadow: inset 0 0 2.5px 2px rgba(0, 0, 0, 0.5);
+    border-radius: 4px;
+    background-color: #d4d4d8;
+}
+   
+::-webkit-scrollbar-thumb {
+    background: #999;
+    border-radius: 2px;
+}
+   
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+   
+/* for Firefox */
+html {scrollbar-color: goldenrod #3d4a59;} 
+
+
+
+
+/*الاكواد الجايا كلها خاصه بالموقع دا فقطططط */
+/*header*/
+.fa-solid{
+    color: var(--icons) ;
+}
+
+
+
+
+
+/*
+:root{
+    --bodyBG: white;
+    --bodyFont: black;
+    --blue: #9fc5ef;
+    --icons: #40464d;
+    --footer-bg: #212529;
+    --white:#fff;
+}
+body{
+    background-color: var(--bodyBG);
+    color: var(--bodyFont)
+}
+
+
+.border{
+    border: 4px solid red;
+}
+.flex{
+    display: flex;
+    align-items: center;
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+html{ 
+    font-family: system-ui, -apple-system, "Roboto" , sans-serif;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+
+}
+
+*,*:before, *:after {box-sizing: inherit;}
+
+
+a , button{
+    all:unset;
+    display: inline-block;
+    transition:0.2s ;
+}
+
+button:active, a:active{
+    scale:0.9;
+}
+
+button:hover, a:hover{
+    cursor: pointer;
+}
+button:disabled{
+    opacity: 0.7;
+    cursor: not-allowed;
+    scale: 1;
+}
+
+li{
+    
+    list-style: none;
+}
+
+main{
+    width: 80%;
+    margin-inline: auto;
+}
+
+::-webkit-scrollbar {
+    width: 0.88rem;
+}
+   
+::-webkit-scrollbar-track {
+    border: 7px solid #292c3b;
+    box-shadow: inset 0 0 2.5px 2px rgba(0, 0, 0, 0.5);
+    border-radius: 4px;
+    background-color: #d4d4d8;
+}
+   
+::-webkit-scrollbar-thumb {
+    background: #999;
+    border-radius: 2px;
+}
+   
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+   
+
+html {scrollbar-color: goldenrod #3d4a59;} 
+
+
+
+
+
+.fa-solid{
+    color: var(--icons) ;
+}*/
